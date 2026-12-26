@@ -300,6 +300,14 @@ function computeCapabilitiesForRoles(roles: string[], isOwner: boolean): Record<
 }
 
 // 1. Health & service diagnostics
+app.get("/", (c) => {
+  return c.json({
+    ok: true,
+    service: "GhalyWorld Church Manager API",
+    health: "/health",
+  });
+});
+
 app.get("/health", async (c) => {
   const pool = getPool();
   await pool.query("SELECT 1");

@@ -10,5 +10,5 @@
     "resolveJsonModule": true,
     "noEmit": true
   },
-  "include": ["neon.ts", "src/**/*.ts", "test/**/*.ts"]
+  "include": ["neon.ts", "api/**/*.ts", "src/**/*.ts", "test/**/*.ts"]
 }

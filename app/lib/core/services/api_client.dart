@@ -26,7 +26,7 @@ typedef IdTokenProvider = Future<String?> Function();
 class AppEnvironmentConfig {
   static const String neonApiBaseUrl = String.fromEnvironment(
     'NEON_API_BASE_URL',
-    defaultValue: 'https://br-lively-waterfall-bd3hd421-api.compute.c-8.us-east-2.aws.neon.tech',
+    defaultValue: 'https://ghalyworld-church-manager.vercel.app/api',
   );
 
   static String resolveApiBaseUrl() {
@@ -115,7 +115,10 @@ class ChurchApiClient {
     Map<String, String>? extraHeaders,
   }) async {
     final normalizedPath = path.startsWith('/') ? path : '/$path';
-    final uri = Uri.parse('$baseUrl$normalizedPath').replace(
+    final rawUri = baseUrl.startsWith('/')
+        ? Uri.base.resolve('$baseUrl$normalizedPath')
+        : Uri.parse('$baseUrl$normalizedPath');
+    final uri = rawUri.replace(
       queryParameters: (query != null && query.isNotEmpty) ? query : null,
     );
 

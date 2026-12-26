@@ -92,6 +92,7 @@ export function validatePasswordPolicy(password: string): PasswordCheckResult {
 
 // Strict CORS origin resolution — never reflects arbitrary origins
 const STATIC_ALLOWED_ORIGINS = new Set<string>([
+  "https://ghalyworld-church-manager.vercel.app",
   "https://church-manager-e5ec1.web.app",
   "https://church-manager-e5ec1.firebaseapp.com",
   "https://ghalyworld.com",
