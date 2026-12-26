@@ -3,59 +3,138 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plans &amp; Pilot Information — GhalyWorld Church Manager</title>
-  <meta name="description" content="Transparent pilot terms, branch and media capacity notes for GhalyWorld Church Manager.">
+  <title>Plans &amp; Capacity — GhalyWorld Church Manager</title>
+  <meta name="description" content="Transparent church workspace plans, branch capacity, and usage visibility for GhalyWorld Church Manager.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./index.html">
-        <span class="brand-mark" aria-hidden="true">GW</span>
+      <a class="brand" href="./index.html" aria-label="GhalyWorld Church Manager home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9h4"/><path d="M12 7v5"/><path d="M14 22v-4a2 2 0 0 0-4 0v4"/><path d="M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22"/><path d="m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7"/></svg>
+        </span>
         <span>GhalyWorld Church Manager</span>
       </a>
-      <div class="nav-actions" style="display:flex">
-        <a class="btn btn-secondary btn-sm" href="./index.html">Back to overview</a>
-        <a class="btn btn-primary btn-sm" href="/app/#/setup">Start church setup</a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./index.html#features">Features</a>
+        <a href="./index.html#care-workflow">Care workflow</a>
+        <a href="./index.html#roles">Roles</a>
+        <a href="./plans.html">Plans</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary btn-sm" href="/app/#/signin">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="/app/#/setup">Register your church</a>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">
+        Menu
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-nav">
+      <a class="drawer-link" href="./index.html">Home overview</a>
+      <a class="drawer-link" href="./index.html#features">Features</a>
+      <a class="drawer-link" href="./index.html#care-workflow">Care workflow</a>
+      <div class="mobile-drawer-actions">
+        <a class="btn btn-secondary" href="/app/#/signin">Sign in</a>
+        <a class="btn btn-primary" href="/app/#/setup">Register your church</a>
       </div>
     </div>
   </header>
 
-  <main id="main-content" class="container" style="padding:48px 24px 80px">
-    <span class="badge badge-info">Pilot &amp; Capacity Terms (L03)</span>
-    <h1 style="font-size:2.5rem;margin:12px 0 12px">Clear plans without hidden limits</h1>
-    <p class="section-lead">Commercial package pricing is confirmed during church pilot onboarding based on active branches, online meeting concurrency, recording retention and optional SMS fallback volume. We do not advertise invented fixed fees or unlimited media promises.</p>
-
-    <div class="two-col">
-      <section class="panel">
-        <h2 style="margin-top:0">Core Church Pilot</h2>
-        <p class="task-meta">Single or multi-branch setup · Android, iOS &amp; Web</p>
-        <ul style="padding-left:20px;color:var(--text-secondary)">
-          <li>Role-aware Today, People, 48-hour First-Timer Care &amp; Activities</li>
-          <li>Sunday service reports, 13 standard reports &amp; PDF/XLSX/CSV exports</li>
-          <li>GHS &amp; multi-currency cash/bank/Mobile Money ledger &amp; reconciliation</li>
-          <li>Scoped in-app announcements &amp; persistent group/direct chat</li>
-          <li>Offline attendance &amp; care queue with conflict review</li>
-        </ul>
-        <div style="margin-top:16px">
-          <a class="btn btn-primary" href="/app/#/setup">Start church setup</a>
+  <main id="main-content">
+    <section class="hero" style="padding-bottom:48px">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Plans &amp; Capacity Terms</span>
         </div>
-      </section>
+        <h1 style="max-width:18ch">Clear plans without hidden limits.</h1>
+        <p class="hero-sub">Church package terms are confirmed transparently based on active branches, member capacity, and optional media or messaging add-ons.</p>
+      </div>
+    </section>
 
-      <section class="panel">
-        <h2 style="margin-top:0">Capacity &amp; Metered Services Disclosure</h2>
-        <p class="task-meta">In-app subscription &amp; usage screen (`S03`) tracks live consumption</p>
-        <ul style="padding-left:20px;color:var(--text-secondary)">
-          <li><strong>Database &amp; Storage:</strong> Cloud SQL for PostgreSQL and private Cloud Storage for receipts, attachments and exports incur ongoing cloud operating costs.</li>
-          <li><strong>LiveKit Meetings &amp; Recordings:</strong> Concurrent rooms, participant counts and optional recording storage are metered and capped by configured church quota.</li>
-          <li><strong>External SMS / Email:</strong> Separately configured per church with explicit opt-in consent and per-message cost visibility.</li>
-        </ul>
-        <div style="margin-top:16px">
-          <a class="btn btn-secondary" href="/app/#/demo">Explore sample demo first</a>
+    <section class="section" style="padding-top:48px">
+      <div class="container">
+        <div class="two-col">
+          <section class="panel">
+            <span class="pill pill-primary">Core Workspace</span>
+            <h2 style="margin-top:14px;font-size:1.45rem">Single or Multi-Branch Church</h2>
+            <p style="color:var(--ink-secondary);margin-top:0">Everything needed to run pastoral care, attendance, reporting, and financial stewardship on Web, iOS, and Android.</p>
+            <ul class="check-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Role-aware Today dashboard, People directory, and 48-hour First-Timer Care</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Service reports, attendance tracking, CSV/XLSX imports, and formal exports</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Multi-currency cash, bank, and Mobile Money ledger with two-person approval</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span>Scoped broadcasts, ministry groups, and offline-ready mobile capture</span>
+              </li>
+            </ul>
+            <div style="margin-top:24px">
+              <a class="btn btn-primary" href="/app/#/setup">Start church setup</a>
+            </div>
+          </section>
+
+          <section class="panel">
+            <span class="pill pill-teal">Infrastructure &amp; Usage</span>
+            <h2 style="margin-top:14px;font-size:1.45rem">Transparent Capacity Disclosure</h2>
+            <p style="color:var(--ink-secondary);margin-top:0">Live workspace consumption is visible inside your workspace settings so your church leadership always knows where capacity stands.</p>
+            <ul class="check-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span><strong>Database &amp; Object Storage:</strong> Managed PostgreSQL and private S3-compatible storage isolate every church workspace cleanly.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span><strong>Optional Online Meetings:</strong> Live video rooms and recordings are metered and capped by your church's configured quota.</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                <span><strong>External SMS / Email:</strong> Separately configured per church with explicit opt-in consent and transparent message volume tracking.</span>
+              </li>
+            </ul>
+            <div style="margin-top:24px">
+              <a class="btn btn-secondary" href="/app/#/signin">Sign in to existing church</a>
+            </div>
+          </section>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="./index.html" style="font-size:0.96rem">
+        <span class="brand-mark" style="width:30px;height:30px;border-radius:8px" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9h4"/><path d="M12 7v5"/><path d="M14 22v-4a2 2 0 0 0-4 0v4"/><path d="M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22"/><path d="m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7"/></svg>
+        </span>
+        <span>GhalyWorld Church Manager</span>
+      </a>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="/app/#/signin">Sign in</a>
+        <a href="/app/#/setup">Start church setup</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
 </body>
 </html>
