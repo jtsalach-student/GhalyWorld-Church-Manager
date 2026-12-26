@@ -1,0 +1,30 @@
+{
+  "name": "ghalyworld-church-manager",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "dev": "tsx src/dev_server.ts",
+    "dev:neon": "neon dev",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "test": "tsx --test test/*.test.ts",
+    "hosting:stage": "cp landing/index.html landing/plans.html landing/styles.css landing/app.js public/ && mkdir -p public/app && cp -R app/build/web/. public/app/"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.900.0",
+    "@aws-sdk/s3-request-presigner": "^3.900.0",
+    "@neon/config": "^1.14.5",
+    "@neon/env": "^2.1.8",
+    "@neon/realtime": "^0.1.0",
+    "dotenv": "^17.2.0",
+    "hono": "^4.10.0",
+    "jose": "^6.1.0",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  }
+}

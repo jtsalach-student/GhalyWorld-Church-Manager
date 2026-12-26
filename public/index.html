@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GhalyWorld Church Manager — Care for your people. Lead with clarity.</title>
+  <meta name="description" content="Members, ministry work, finances and every branch—in one place. Built for independent multi-branch churches on Android, iOS and web.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="GhalyWorld Church Manager home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9h4"/><path d="M12 7v5"/><path d="M14 22v-4a2 2 0 0 0-4 0v4"/><path d="M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22"/><path d="m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7"/></svg>
+        </span>
+        <span>GhalyWorld Church Manager</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#care-workflow">How it works</a>
+        <a href="#church-metrics">Church Metrics</a>
+        <a href="#branches">Branches</a>
+        <a href="./plans.html">Plans</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary btn-sm" href="/app/#/signin">Sign in</a>
+        <a class="btn btn-primary btn-sm" href="/app/#/demo">Explore the app</a>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">
+        Menu
+      </button>
+    </div>
+
+    <div class="container mobile-drawer" id="mobile-nav">
+      <a href="#care-workflow">How it works</a>
+      <a href="#church-metrics">Church Metrics</a>
+      <a href="#branches">Branches</a>
+      <a href="./plans.html">Plans &amp; pilot info</a>
+      <a href="/app/#/signin">Sign in</a>
+      <a href="/app/#/setup">Start church setup</a>
+      <div style="padding-top:12px">
+        <a class="btn btn-primary" style="width:100%;color:#fff;justify-content:center" href="/app/#/demo">Explore the app</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Care for your people.<br>Lead with clarity.</h1>
+          <p class="hero-sub">Members, ministry work, finances and every branch—in one place.</p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="/app/#/demo">Explore the app</a>
+            <a class="btn btn-secondary" href="#care-workflow">See the care workflow</a>
+          </div>
+          <p class="task-meta">Built for Android, iOS and web · <a href="/app/#/setup" style="color:var(--primary);font-weight:600">Register your church</a></p>
+        </div>
+
+        <div class="panel" aria-label="Illustrative Today screen preview">
+          <div class="preview-header">
+            <div>
+              <strong>Today · Grace Chapel International</strong>
+              <p class="task-meta">Accra Central Branch (Africa/Accra · GHS)</p>
+            </div>
+            <span class="badge badge-neutral">Sample data</span>
+          </div>
+
+          <div class="task-row">
+            <div>
+              <p class="task-title">Akosua Boateng — First-timer call</p>
+              <p class="task-meta">Owner: Pastor Mensah · First attended Sun 09:00</p>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="badge badge-warning tabular">Due in 6 hours</span>
+              <a class="btn btn-primary btn-sm" href="/app/#/demo">Record call</a>
+            </div>
+          </div>
+
+          <div class="task-row">
+            <div>
+              <p class="task-title">Tuesday Care Calls (13:00 reminder)</p>
+              <p class="task-meta">8 of 10 calls completed — 2 still due</p>
+            </div>
+            <span class="badge badge-info tabular">2 open</span>
+          </div>
+
+          <div class="task-row">
+            <div>
+              <p class="task-title">Sunday Service Report &amp; Offering</p>
+              <p class="task-meta">Attendance finalised · GHS 4,280.00 pending finance check</p>
+            </div>
+            <span class="badge badge-warning">Needs approval</span>
+          </div>
+
+          <div class="mobile-capsule-preview" aria-label="Mobile navigation preview">
+            <div class="mobile-capsule-item active">
+              <span>Today</span>
+              <span class="active-dot" aria-hidden="true"></span>
+            </div>
+            <div class="mobile-capsule-item"><span>People</span></div>
+            <div class="mobile-capsule-item"><span>Activities</span></div>
+            <div class="mobile-capsule-item"><span>Messages</span></div>
+            <div class="mobile-capsule-item"><span>More</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story 1: Interactive care workflow -->
+    <section class="section" id="care-workflow">
+      <div class="container">
+        <h2>From first visit to lasting connection.</h2>
+        <p class="section-lead">Every first-timer gets one named owner and a visible 48-hour clock calculated from first attendance—never reset by edits, reassignments or offline sync. <span class="badge badge-neutral">Sample data</span></p>
+
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px" role="group" aria-label="Care workflow controls">
+          <button type="button" class="btn btn-primary btn-sm" id="wf-play">Play sequence</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="wf-prev">Previous</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="wf-next">Next</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="wf-reset">Replay</button>
+        </div>
+
+        <div class="step-grid" id="wf-steps">
+          <article class="step-card active" data-step="0">
+            <span class="badge badge-info">Step 1 · First visit</span>
+            <h3 style="margin:10px 0 6px;font-size:1.05rem">Captured at Sunday service</h3>
+            <p class="task-meta">Save phone &amp; contact preference in under a minute without forcing an email. Duplicate check prevents creating two records.</p>
+          </article>
+          <article class="step-card" data-step="1">
+            <span class="badge badge-warning">Step 2 · Owner assigned</span>
+            <h3 style="margin:10px 0 6px;font-size:1.05rem">48-hour clock starts</h3>
+            <p class="task-meta">Assigned to Pastor Mensah. Visible in Today, Care queue and branch oversight immediately—unassigned cases trigger supervisor alerts.</p>
+          </article>
+          <article class="step-card" data-step="2">
+            <span class="badge badge-success">Step 3 · Call recorded</span>
+            <h3 style="margin:10px 0 6px;font-size:1.05rem">Outcome logged honestly</h3>
+            <p class="task-meta">No answer logs an attempt; Reached closes the call task and schedules the agreed follow-up, cancelling stale Tuesday reminders.</p>
+          </article>
+          <article class="step-card" data-step="3">
+            <span class="badge badge-success">Step 4 · Visit agreed</span>
+            <h3 style="margin:10px 0 6px;font-size:1.05rem">Thursday visit or exception</h3>
+            <p class="task-meta">Agreed visits enter the activity calendar. Declined or unavailable visits are recorded transparently rather than marked complete.</p>
+          </article>
+        </div>
+        <p class="task-meta" id="wf-status" aria-live="polite" style="margin-top:12px">Showing Step 1 of 4: Captured at Sunday service.</p>
+      </div>
+    </section>
+
+    <!-- Story 2: One church. Every branch in view. -->
+    <section class="section" id="branches">
+      <div class="container">
+        <h2>One church. Every branch in view.</h2>
+        <p class="section-lead">Senior leadership can oversee consolidated totals across branches or inspect one branch—while branch transfers and internal branch transfers never distort church growth or income. <span class="badge badge-neutral">Sample data</span></p>
+
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px" role="group" aria-label="Sample branch scope">
+          <button type="button" class="btn btn-primary btn-sm branch-btn" data-branch="all">All branches</button>
+          <button type="button" class="btn btn-secondary btn-sm branch-btn" data-branch="accra">Accra Central</button>
+          <button type="button" class="btn btn-secondary btn-sm branch-btn" data-branch="kumasi">Kumasi</button>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <span class="badge badge-info" id="branch-scope-badge">All permitted branches · Last 7 days</span>
+            <p class="metric-value tabular" id="branch-attendance-val">312 unique attendees</p>
+            <p class="task-meta" id="branch-attendance-note">Plus 24 anonymous headcount · 1 branch attendance not yet finalised (disclosed in completeness).</p>
+          </div>
+          <div class="panel">
+            <span class="badge badge-success">Consolidated Finances (GHS)</span>
+            <p class="metric-value tabular" id="branch-finance-val">GHS 18,450.00 net</p>
+            <p class="task-meta" id="branch-finance-note">Internal branch transfers eliminated · Reconciled through Sunday.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story 3: Church Metrics -->
+    <section class="section" id="church-metrics">
+      <div class="container">
+        <h2>Clear numbers. Useful next steps.</h2>
+        <p class="section-lead">Church Metrics answers daily pastoral and financial questions from canonical server records, showing counts alongside percentages, explicit denominators, and direct links to the work behind each figure.</p>
+
+        <div class="two-col">
+          <div class="panel">
+            <span class="badge badge-neutral">Sample data · Pastor care workload</span>
+            <p class="metric-value tabular">8 of 10 calls completed — 2 still due</p>
+            <p class="task-meta">Period: This week · Denominator: 10 eligible tasks due · 0 unassigned · Updated just now.</p>
+            <div style="margin-top:14px">
+              <a class="btn btn-secondary btn-sm" href="/app/#/demo">Open supporting work in demo</a>
+            </div>
+          </div>
+
+          <div class="panel">
+            <span class="badge badge-neutral">Honest reporting rules</span>
+            <ul style="margin:10px 0 0;padding-left:20px;color:var(--text-secondary)">
+              <li>Unknown attendance stays labelled <strong>Incomplete data</strong>—never silent absence or fake zero.</li>
+              <li>Whole-church completion divides total completed tasks by total due tasks—never averaging branch percentages.</li>
+              <li>Every report exports to print-friendly PDF, Excel and CSV with dated snapshots and revision history.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story 4: Roles & connected communication -->
+    <section class="section" id="roles">
+      <div class="container">
+        <h2>Every role sees the work it owns.</h2>
+        <p class="section-lead">One person can serve as a pastor, sing in the choir, and lead an outreach team without mixing permissions. Only the senior pastor can broadcast to the whole church.</p>
+
+        <div class="two-col">
+          <div class="panel">
+            <h3 style="margin-top:0">Ministry, care &amp; groups</h3>
+            <p class="task-meta">Senior pastors oversee branches, transfer leadership safely without losing task deadlines, and issue church-wide or branch broadcasts. Pastors and group leaders focus on their assigned members, choir/team chat, and scheduled LiveKit online meetings.</p>
+          </div>
+          <div class="panel">
+            <h3 style="margin-top:0">Attendance &amp; finances</h3>
+            <p class="task-meta">Attendance volunteers capture Sunday rosters, first-timers, and offline check-ins. Treasurers record GHS cash, bank and Mobile Money entries with approval separation, exact balances, and statement reconciliation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA & FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="panel" style="margin-bottom:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+          <div>
+            <h2 style="margin-bottom:6px">Ready to organise your church care and branches?</h2>
+            <p class="task-meta">Try the interactive sample workspace first, or register your church and first branch in minutes.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a class="btn btn-secondary" href="/app/#/demo">Explore the app</a>
+            <a class="btn btn-primary" href="/app/#/setup">Start church setup</a>
+          </div>
+        </div>
+
+        <h2>Common questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>How long does initial church setup take?</h3>
+            <p>Setup collects your church name, first branch, timezone (default Africa/Accra) and currency (default GHS), then seeds an editable weekly schedule. Member imports, extra branches and finance approvals follow when you are ready.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does it work for a single-branch church?</h3>
+            <p>Yes. Single-branch churches hide the branch switcher until a second branch is added, keeping daily screens uncluttered.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can leaders record attendance or calls offline?</h3>
+            <p>Yes. Authorised attendance and care actions queue locally on Android, iOS and supported web browsers, survive restarts, and sync cleanly with visible conflict checks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>GhalyWorld Church Manager · Includes Church Metrics</span>
+      <div class="footer-links">
+        <a href="./plans.html">Plans &amp; pilot info</a>
+        <a href="/app/#/demo">Sample demo</a>
+        <a href="/app/#/signin">Sign in</a>
+        <a href="/app/#/setup">Church setup</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

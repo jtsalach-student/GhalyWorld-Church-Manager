@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "GhalyWorld Church Manager Design Tokens",
+  "version": "1.0.0",
+  "foundation": "Cobalt Clarity (Option A) with bounded Spatial, Glassmorphism, and Soft Neumorphism refinements",
+  "colors": {
+    "canvas": "#F7F9FC",
+    "surface": "#FFFFFF",
+    "surfaceSubtle": "#F1F5F9",
+    "textPrimary": "#16243A",
+    "textSecondary": "#526176",
+    "divider": "#D9E1EC",
+    "controlBoundary": "#7B8BA3",
+    "primary": "#1D4ED8",
+    "primaryHover": "#1E40AF",
+    "primaryTint": "#EFF6FF",
+    "onPrimary": "#FFFFFF",
+    "focusRing": "#2563EB",
+    "successText": "#166534",
+    "successBg": "#F0FDF4",
+    "warningText": "#854D0E",
+    "warningBg": "#FFFBEB",
+    "dangerText": "#B91C1C",
+    "dangerBg": "#FEF2F2",
+    "infoText": "#1E40AF",
+    "infoBg": "#EFF6FF",
+    "glassBacking": "rgba(255, 255, 255, 0.94)",
+    "glassBorder": "rgba(217, 225, 236, 0.95)",
+    "glassHighlight": "rgba(255, 255, 255, 0.90)",
+    "meetingControlSurface": "rgba(15, 23, 42, 0.88)",
+    "meetingControlText": "#F8FAFC",
+    "backdropScrim": "rgba(22, 36, 58, 0.36)"
+  },
+  "typography": {
+    "fontFamily": "Inter",
+    "fallback": ["system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"],
+    "sizes": {
+      "supporting": 14,
+      "body": 16,
+      "bodyLarge": 18,
+      "sectionTitle": 24,
+      "pageTitle": 32,
+      "landingHeroMobile": 40,
+      "landingHeroDesktop": 64
+    },
+    "lineHeights": {
+      "body": 1.5,
+      "heading": 1.2
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "spacing": [4, 8, 12, 16, 24, 32, 48, 64, 96],
+  "radii": {
+    "control": 8,
+    "panel": 12,
+    "dialog": 16,
+    "pill": 9999,
+    "glassCapsuleMinHeight": 76,
+    "glassCapsuleMaxHeight": 84
+  },
+  "breakpoints": {
+    "compactMax": 599,
+    "mediumMin": 600,
+    "mediumMax": 1023,
+    "expandedMin": 1024,
+    "contentMaxWidth": 1200
+  },
+  "targets": {
+    "minTouchTarget": 48,
+    "iconDefault": 20,
+    "iconNav": 22
+  },
+  "elevation": {
+    "panelShadow": "0 2px 8px rgba(22, 36, 58, 0.06)",
+    "floatingNavShadow": "0 10px 28px rgba(22, 36, 58, 0.12)",
+    "overlayShadow": "0 16px 40px rgba(22, 36, 58, 0.16)",
+    "glassBlurPx": 14
+  },
+  "motion": {
+    "pressMs": 110,
+    "pressScale": 0.98,
+    "tabFadeMs": 180,
+    "rowTransitionMs": 200,
+    "rowOffsetPx": 6,
+    "drawerMs": 280,
+    "dialogMs": 220,
+    "routeMs": 240,
+    "landingEntranceMs": 400,
+    "skeletonDelayMs": 150,
+    "slowLoadMs": 5000,
+    "bottomNavBounce": {
+      "totalDurationMs": 260,
+      "peakTimeMs": 90,
+      "peakLiftPx": -4,
+      "peakScale": 1.08,
+      "reboundTimeMs": 175,
+      "reboundDropPx": 1,
+      "reboundScale": 0.99,
+      "dotTransitionMs": 190
+    }
+  }
+}
